@@ -7,6 +7,7 @@
 - [DB_CLEAN_FS](Errors#db_clean_fs)
 - [DB_SAVE_FS](Errors#db_save_fs)
 - [AMBUSH_NO_CALLBACK](Errors#ambush_no_callback)
+- [AMBUSH_INVALID_REFERENCE](Errors#ambush_invalid_reference)
 - [AMBUSH_CLEAN_FS](Errors#ambush_clean_fs)
 - [AMBUSH_SAVE_FS](Errors#ambush_save_fs)
 - [AMBUSH_INVALID_DATA](Errors#ambush_invalid_data)
