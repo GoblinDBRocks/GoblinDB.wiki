@@ -19,7 +19,8 @@ Database saving error in file System.
 ## AMBUSH_NO_CALLBACK
 Ambush execution warning: no CALLBACK provided or CALLBACK is not a function.
 
-AMBUSH_INVALID_REFERENCE':'Ambush RUN error: no ambush function registered with that ID
+## AMBUSH_INVALID_REFERENCE
+Ambush RUN error: no ambush function registered with that ID
 
 ## AMBUSH_CLEAN_FS
 Ambush cleaning before saving error in file System.
@@ -55,4 +56,4 @@ Ambush error: The provided ID doesn not belong to any stored ambush function.
 Database delete error: Invalid pointer, there is no data in that part of tree.
 
 ## DB_DELETE_MISSING_POINT
-Database delete error: Missing point that indicates where to delete. It\'s mandatory, if you want to delete from root use truncate() instead.
+Database delete error: Missing point that indicates where to delete. It's mandatory, if you want to delete from root use truncate() instead.
